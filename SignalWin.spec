@@ -189,7 +189,7 @@ excludes = [
 
 a = Analysis(
     [str(ROOT / "run.py")],
-    pathex=[str(ROOT), r"P:\ModernTtk"],
+    pathex=[str(ROOT)],
     binaries=binaries,
     datas=datas,
     hiddenimports=hiddenimports,

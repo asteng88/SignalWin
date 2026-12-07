@@ -104,13 +104,10 @@ wheels = [
 [[package]]
 name = "modernttk"
 version = "0.2.0"
-source = { editable = "P:/ModernTtk" }
+source = { git = "https://github.com/asteng88/ModernTtk.git?branch=main#070187705ee18caa36238f5f36baadcccbe5af2f" }
 dependencies = [
     { name = "pillow" },
 ]
-
-[package.metadata]
-requires-dist = [{ name = "pillow", specifier = ">=9.5.0" }]
 
 [[package]]
 name = "mss"
@@ -434,7 +431,7 @@ dev = [
 requires-dist = [
     { name = "av", specifier = ">=14.0.0" },
     { name = "darkdetect", specifier = ">=0.8.0" },
-    { name = "modernttk", editable = "P:/ModernTtk" },
+    { name = "modernttk", git = "https://github.com/asteng88/ModernTtk.git?branch=main" },
     { name = "mss", specifier = ">=10.0.0" },
     { name = "numpy", specifier = ">=2.0.0" },
     { name = "opencv-python", specifier = ">=4.10.0" },

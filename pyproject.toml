@@ -45,7 +45,7 @@ testpaths = ["tests"]
 pythonpath = ["."]
 
 [tool.uv.sources]
-modernttk = { path = "P:/ModernTtk", editable = true }
+modernttk = { git = "https://github.com/asteng88/ModernTtk.git", branch = "main" }
 
 [dependency-groups]
 dev = [

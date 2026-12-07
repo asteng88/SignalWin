@@ -1,6 +1,6 @@
 # SignalWin
 
-Windows Python port of **SignalVue** (originally built in SwiftUI/AppKit for macOS), powered by **`ModernTtk` (`P:\ModernTtk`)**, **PyAV** (bundled FFmpeg), **OpenCV**, **Pillow**, **sounddevice (WASAPI)**, **mss**, and **pyvirtualcam**, managed with **`uv`**.
+Windows Python port of **SignalVue** (originally built in SwiftUI/AppKit for macOS), powered by **[ModernTtk](https://github.com/asteng88/ModernTtk)**, **PyAV** (bundled FFmpeg), **OpenCV**, **Pillow**, **sounddevice (WASAPI)**, **mss**, and **pyvirtualcam**, managed with **`uv`**.
 
 ## Installing & Running SignalWin
 
