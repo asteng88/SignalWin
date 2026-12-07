@@ -1,0 +1,53 @@
+[project]
+name = "signalwin"
+version = "0.6.1"
+description = "SignalWin — Windows port of SignalVue, a live event media switcher with ModernTtk/Tkinter UI"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "pillow>=11.0.0",
+    "numpy>=2.0.0",
+    "opencv-python>=4.10.0",
+    "av>=14.0.0",
+    "sounddevice>=0.5.0",
+    "mss>=10.0.0",
+    "screeninfo>=0.8.1",
+    "pyvirtualcam>=0.12.0",
+    "pywin32>=308; sys_platform == 'win32'",
+    "darkdetect>=0.8.0",
+    "tkinterdnd2>=0.4.2",
+    "modernttk",
+    "resvg-py>=0.5.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+]
+
+[project.scripts]
+signalwin = "signalwin.app:main"
+signalwin-install-camera = "signalwin.app:install_camera_cli"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["signalwin"]
+
+[tool.hatch.build.targets.wheel.force-include]
+"assets" = "signalwin/assets"
+"VERSION" = "signalwin/VERSION"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.uv.sources]
+modernttk = { path = "P:/ModernTtk", editable = true }
+
+[dependency-groups]
+dev = [
+    "pyinstaller>=6.22.3",
+]
